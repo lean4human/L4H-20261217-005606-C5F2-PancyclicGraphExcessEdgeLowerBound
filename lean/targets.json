@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005606-C5F2-PancyclicGraphExcessEdgeLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "50fca5b0a72a7dfbd20ecf536d33e01cd9df4ba874c5a9487051658107126b48",
+      "source": {
+        "revision": "90aa8ec5da84e178a1eec412342d52d3ff97dbc5",
+        "path": "README.md",
+        "sha256": "f66042258defb1caf66b917492c8105f6ba3a15819a5a6086935071b834dfa98",
+        "authors": [
+          "J. A. Bondy",
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1016, final question in the problem box. Erdős (1971), printed page 101, Problem 10, definition of the iteration count.",
+        "prior_credit": "Erdős attributes the minimum-edge problem to J. A. Bondy and discusses the expected sharpness of the upper bound in Problem 10. The Erdős Problems entry explicitly asks for the matching lower bound up to an absolute additive constant. KNT gives a written proof in Corollary 4.2 of The minimum number of edges in a pancyclic graph (2026)."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 3$, let $n+h(n)$ be the minimum number of edges of a pancyclic simple graph on $n$ vertices. Is there an absolute constant $C\\ge 0$ such that the following holds for all $n\\ge 3$? $$h(n)\\ge \\log_2 n+\\log_* n-C$$",
+          "title": "Iterated-logarithm lower bound for excess edges in pancyclic graphs (Erdős Problem 1016)",
+          "value": "The target captures how many extra edges a spanning cycle needs to realize every possible cycle length, including the iterated-logarithm correction up to a uniform constant."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 3$，记 $n+h(n)$ 为 $n$ 个顶点的泛圈简单图的最少边数。是否存在绝对常数 $C\\ge 0$，使得对所有 $n\\ge 3$ 都满足以下不等式？ $$h(n)\\ge \\log_2 n+\\log_* n-C$$",
+          "title": "泛圈图额外边数的迭代对数下界（埃尔德什问题 1016）",
+          "value": "这个目标刻画在一个生成圈之外至少需要多少条边才能实现每一种圈长，并把迭代对数修正项精确到统一的加法常数。"
+        }
+      }
+    }
+  }
 }
